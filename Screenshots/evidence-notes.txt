@@ -1,0 +1,6 @@
+Evidence notes:
+- 03-header-analyzer-error.png is the actual screenshot supplied during the task,
+  showing that Google Messageheader did not recognize the fabricated header.
+- Other screenshots (sample email open, header text open, folder layout) were
+  not fabricated. Capture them locally if your submission requires visual
+  evidence of those screens.

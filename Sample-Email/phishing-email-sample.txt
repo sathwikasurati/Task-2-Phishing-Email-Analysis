@@ -1,0 +1,32 @@
+SIMULATED PHISHING EMAIL SAMPLE
+(Training-only example; not a real email and not sent to any recipient)
+
+Subject: URGENT! Your Bank Account Will Be Blocked
+From: Bank Security Team <security-alert@bank-verification.example>
+To: customer@gmail.com
+Date: 13 December 2026
+
+Email body:
+
+Dear Customer,
+
+We have detected unusual activity in your bank account.
+
+For security reasons, your account will be temporarily suspended within 24 hours.
+
+To avoid permanent account blocking, you must verify your account immediately.
+
+Click the link below to restore your account:
+http://bank-verification.example/login
+
+Failure to verify your account will result in permanent account suspension.
+
+Please provide your account details and password to complete the verification process.
+
+Thank you,
+Bank Security Department
+
+Safety note:
+The .example top-level domain is reserved for documentation and examples.
+The URL above is not a live banking website. Do not replace it with a real
+brand's domain or visit unknown links during analysis.

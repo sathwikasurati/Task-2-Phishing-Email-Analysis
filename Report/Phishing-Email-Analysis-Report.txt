@@ -1,0 +1,96 @@
+TASK 2: ANALYZE A PHISHING EMAIL SAMPLE
+Cyber Security Internship
+
+1. Objective
+Identify phishing characteristics in a suspicious email sample by examining
+the sender, message content, header fields, URL and social-engineering tactics.
+
+2. Methodology
+A simulated training email was created for safe analysis. The sample uses the
+reserved .example domain and was not sent or received as a real email. Header
+fields were manually inspected. The Google Admin Toolbox Messageheader page
+was also tested with the fabricated header, but it returned:
+"We were not able to recognize email headers in the text you entered."
+This result is recorded honestly; no successful online header analysis is
+claimed.
+
+3. Sample overview
+Subject: URGENT! Your Bank Account Will Be Blocked
+Displayed sender: security-alert@bank-verification.example
+Message theme: A claimed bank security alert asking the recipient to verify
+account details and password to avoid suspension.
+
+4. Phishing indicators observed in the simulated sample
+A. Sender identity:
+The sender uses a generic bank-verification.example domain and does not
+establish a connection to a known bank's official domain.
+
+B. Urgency:
+The message says the account will be suspended within 24 hours and demands
+immediate verification. This pressures the recipient to act without checking.
+
+C. Threatening language:
+It threatens permanent account suspension if the recipient does not comply.
+
+D. Credential request:
+It asks for account details and a password. Legitimate organizations should
+not ask users to disclose their password by email.
+
+E. Suspicious URL:
+The message includes http://bank-verification.example/login. It uses HTTP and
+a generic domain. The .example domain is reserved for documentation, so this
+is a training URL, not a live website.
+
+F. Sender/header inconsistencies:
+The fabricated header has a Return-Path and Reply-To on
+untrusted-sender.example, unlike the displayed From domain. This mismatch is
+a warning sign in the scenario.
+
+G. Authentication fields:
+The fabricated Authentication-Results line states SPF=fail, DKIM=fail and
+DMARC=fail. These are deliberately simulated values, not results verified
+against a real message.
+
+H. Header analyzer limitation:
+Google Admin Toolbox Messageheader did not recognize the manually fabricated
+header. This indicates the supplied text was not accepted as a parseable raw
+email header. It does not prove or disprove that an actual email is malicious.
+
+5. Results summary
+- Suspicious sender/domain: Present in simulated sample.
+- Urgent deadline: Present.
+- Threat of account suspension: Present.
+- Password request: Present.
+- Suspicious URL characteristics: Present.
+- Return-Path / Reply-To mismatch: Present in fabricated header.
+- SPF/DKIM/DMARC failures: Included as simulated values only.
+- Online analyzer: Parsing unsuccessful; no verified routing/authentication
+  result obtained.
+
+6. Conclusion
+The training email contains multiple common phishing characteristics:
+impersonation, urgency, threats, a suspicious login URL and a request for
+sensitive credentials. The fabricated header also demonstrates how sender
+field mismatches and authentication results can be examined. Because the
+sample and header are simulated, this exercise demonstrates an analysis
+method rather than forensic verification of a real email.
+
+7. Recommended actions for a recipient
+- Do not click links, open attachments or reply.
+- Do not provide passwords, OTPs or banking information.
+- Verify the alert using the bank's official app or a phone number from its
+  official website or bank card.
+- Report the message through the email provider's phishing-reporting option.
+- If credentials were already shared, change them using the official site/app
+  and contact the bank immediately.
+
+8. Limitations
+This is a controlled, simulated example. No real email headers, sender IP
+addresses, DNS records, URLs or attachments were collected. The SPF, DKIM and
+DMARC values are illustrative and were not independently tested. The
+Messageheader analyzer rejected the fabricated header, so no successful
+automated header analysis is claimed.
+
+9. Key concepts
+Phishing; email spoofing; email headers; SPF; DKIM; DMARC; social engineering;
+URL inspection; threat detection.

@@ -1,0 +1,18 @@
+URL ANALYSIS
+Sample URL: http://bank-verification.example/login
+
+Observations:
+1. The URL uses HTTP rather than HTTPS, so the connection is not protected by
+   TLS in the way HTTPS connections are.
+2. The domain name is generic and does not establish that it belongs to a
+   legitimate bank.
+3. The /login path is consistent with a sign-in or credential collection page,
+   but the path alone does not prove malicious activity.
+4. The .example domain is reserved for documentation; this is a simulated URL,
+   not a live phishing site.
+5. No link was clicked and no website was visited.
+
+Conclusion:
+The URL has warning signs in the context of the message. A real URL should be
+checked independently, without opening it, and compared with the bank's
+official domain obtained from a trusted source.

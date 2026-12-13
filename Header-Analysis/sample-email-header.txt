@@ -1,0 +1,25 @@
+SIMULATED EMAIL HEADER FOR MANUAL TRAINING ONLY
+This is fabricated data. It was not extracted from a real delivered email.
+
+From: Bank Security Team <security-alert@bank-verification.example>
+To: customer@gmail.com
+Subject: URGENT! Your Bank Account Will Be Blocked
+Date: Sun, 13 Dec 2026 10:30:00 +0000
+Message-ID: <12345.fake@bank-verification.example>
+Return-Path: <unknown@untrusted-sender.example>
+Reply-To: <support@untrusted-sender.example>
+Received: from suspicious-host.untrusted-sender.example
+    by mail.example.net;
+Authentication-Results: mail.example.net;
+    spf=fail;
+    dkim=fail;
+    dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Interpretation:
+- From claims to represent a bank security team.
+- Return-Path and Reply-To use a different domain from the displayed sender.
+- SPF, DKIM and DMARC are explicitly marked as fail in this fabricated example.
+- These values are illustrative only and are NOT verified authentication results.
+- The Received line is illustrative and does not prove a real sending route.
